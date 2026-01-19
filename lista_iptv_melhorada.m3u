@@ -2,7 +2,20 @@
 #EXTINF:-1 tvg-id="4829" tvg-name="4829" group-title="TV",4829
 http://vipketseyket.top:8080/VIP017741743173529373/aacb05f76c36/4829
 #EXTINF:-1 tvg-id="4830" tvg-name="4830" group-title="TV",4830
-http://vipketseyket.top:8080/VIP017741743173529373/aacb05f76c36/4830
+http://vipketseyket.top:8080/VIP017741743173529373/aacb05f76c36/4830#EXTM3U
+
+#EXTINF:-1 tvg-id="globo.br" tvg-name="Globo HD" tvg-logo="https://i.imgur.com/7k8g6zP.png" group-title="TV ABERTA",Globo HD
+http://vipketseyket.top:8080/SEU_USUARIO/SEU_SENHA/4829
+
+#EXTINF:-1 tvg-id="record.br" tvg-name="Record HD" tvg-logo="https://i.imgur.com/N0e2X4J.png" group-title="TV ABERTA",Record HD
+http://vipketseyket.top:8080/SEU_USUARIO/SEU_SENHA/4842
+
+#EXTINF:-1 tvg-id="band.br" tvg-name="Band HD" tvg-logo="https://i.imgur.com/GXbnuZQ.png" group-title="TV ABERTA",Band HD
+http://vipketseyket.top:8080/SEU_USUARIO/SEU_SENHA/4850
+
+#EXTINF:-1 tvg-id="sbt.br" tvg-name="SBT HD" tvg-logo="https://i.imgur.com/Eyq1JYQ.png" group-title="TV ABERTA",SBT HD
+http://vipketseyket.top:8080/SEU_USUARIO/SEU_SENHA/4860
+
 #EXTINF:-1 tvg-id="4833" tvg-name="4833" group-title="TV",4833
 http://vipketseyket.top:8080/VIP017741743173529373/aacb05f76c36/4833
 #EXTINF:-1 tvg-id="4834" tvg-name="4834" group-title="TV",4834
